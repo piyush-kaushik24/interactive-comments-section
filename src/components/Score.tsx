@@ -38,7 +38,7 @@ function Score({ score, id, currentUser, userVote, username }: ScoreProp) {
         currentUser={currentUser}
         username={username}
 
-        updateScore={() => increaseScore(id, currentUser)}
+        updateScore={() => increaseScore(id)}
         onScoreUpdate={handleIncrease}
         voteDisabled={currentVote === 1}
         aria-label="Increase score."
@@ -52,7 +52,7 @@ function Score({ score, id, currentUser, userVote, username }: ScoreProp) {
         currentUser={currentUser}
         username={username}
 
-        updateScore={() => decreaseScore(id, currentUser)}
+        updateScore={() => decreaseScore(id)}
         onScoreUpdate={handleDecrease}
         voteDisabled={currentVote === -1}
         aria-label="Decrease score."
